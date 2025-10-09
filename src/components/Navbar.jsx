@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 import { useState } from "react";
 
@@ -5,24 +6,70 @@ function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav style={{ background: "#0d6efd", padding: "10px", color: "white" }}>
-      <div className="container" style={{ display: "flex", justifyContent: "space-between" }}>
-        <h2>MyWebsite</h2>
+    <nav className="bg-blue-600 text-white fixed top-0 left-0 w-full shadow-md z-50">
+      <div className="container mx-auto flex justify-between items-center px-4 py-3">
+        {/* Logo */}
+        <h2 className="text-2xl font-bold">MyWebsite</h2>
 
-        <button 
-          onClick={() => setMenuOpen(!menuOpen)} 
-          style={{ background: "white", border: "none", padding: "5px 10px", display: "none" }}
-          className="mobile-menu"
+        {/* Mobile Menu Button */}
+        <button
+          onClick={() => setMenuOpen(!menuOpen)}
+          className="block md:hidden bg-white text-blue-600 px-3 py-1 rounded focus:outline-none"
         >
-          ☰
+          {menuOpen ? "✕" : "☰"}
         </button>
 
-        <ul style={{ display: "flex", gap: "20px", listStyle: "none" }} className={menuOpen ? "show" : "hide"}>
-          <li><Link to="/" style={{ color: "white", textDecoration: "none" }}>Home</Link></li>
-          <li><Link to="/about" style={{ color: "white", textDecoration: "none" }}>About</Link></li>
-          <li><Link to="/products" style={{ color: "white", textDecoration: "none" }}>Products</Link></li>
-          <li><Link to="/services" style={{ color: "white", textDecoration: "none" }}>Services</Link></li>
-          <li><Link to="/contact" style={{ color: "white", textDecoration: "none" }}>Contact</Link></li>
+        {/* Nav Links */}
+        <ul
+          className={`absolute md:static left-0 top-full w-full md:w-auto bg-blue-600 md:bg-transparent flex flex-col md:flex-row items-center md:items-center gap-4 p-4 md:p-0 transition-all duration-300 ease-in-out ${
+            menuOpen ? "opacity-100 visible" : "opacity-0 invisible md:opacity-100 md:visible"
+          }`}
+        >
+          <li>
+            <Link
+              to="/"
+              className="hover:bg-blue-700 px-3 py-2 rounded w-full block text-center md:inline-block"
+              onClick={() => setMenuOpen(false)}
+            >
+              Home
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="/about"
+              className="hover:bg-blue-700 px-3 py-2 rounded w-full block text-center md:inline-block"
+              onClick={() => setMenuOpen(false)}
+            >
+              About
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="/products"
+              className="hover:bg-blue-700 px-3 py-2 rounded w-full block text-center md:inline-block"
+              onClick={() => setMenuOpen(false)}
+            >
+              Products
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="/services"
+              className="hover:bg-blue-700 px-3 py-2 rounded w-full block text-center md:inline-block"
+              onClick={() => setMenuOpen(false)}
+            >
+              Services
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="/contact"
+              className="hover:bg-blue-700 px-3 py-2 rounded w-full block text-center md:inline-block"
+              onClick={() => setMenuOpen(false)}
+            >
+              Contact
+            </Link>
+          </li>
         </ul>
       </div>
     </nav>
