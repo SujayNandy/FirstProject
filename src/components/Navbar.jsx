@@ -9,7 +9,7 @@ function Navbar() {
       <div className="container mx-auto flex justify-between items-center px-4 py-3">
         {/* Logo */}
         <h2 className="text-2xl font-bold underline text-green-4">Nandi Group</h2>
-
+    
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
