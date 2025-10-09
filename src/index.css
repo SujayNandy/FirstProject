@@ -23,6 +23,3 @@ body {
     display: flex !important;
   }
 }
-@theme{
-  --font-sans: ui-sans-serif, system-ui,
-}
