@@ -206,7 +206,7 @@ const ProductList = () => {
 
   return (
     <div className="p-6 font-sans">
-      <h2 className="text-2xl font-bold mb-6 text-center">Product List</h2>
+      <h2 className="text-2xl font-bold mb-6 text-center mt-10">Product List</h2>
       <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {products.map((product) => (
           <div key={product.id} className="bg-white border border-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition-shadow">
