@@ -3,11 +3,11 @@
 // etc.
 
 const teachers = [
-  { id: 1, name: "Alice Johnson", age: 34, position: "Math Teacher", image: "/pictures/img.jpg" },
-  { id: 2, name: "Bob Smith", age: 29, position: "Physics Teacher", image: "/images/teacher2.jpg" },
-  { id: 3, name: "Catherine Lee", age: 41, position: "Chemistry Teacher", image: "/images/teacher3.jpg" },
-  { id: 4, name: "David Brown", age: 36, position: "English Teacher", image: "/images/teacher4.jpg" },
-  { id: 5, name: "Eva Wilson", age: 30, position: "Biology Teacher", image: "/images/teacher5.jpg" },
+  { id: 1, name: "Sujay Nandy", age: 34, position: "Math Teacher", image: "/pictures/img.jpg" },
+  { id: 2, name: "Shuvo Das", age: 29, position: "Physics Teacher", image: "/images/teacher2.jpg" },
+  { id: 3, name: "Modhu Das", age: 41, position: "Chemistry Teacher", image: "/images/teacher3.jpg" },
+  { id: 4, name: "Promit Roy", age: 36, position: "English Teacher", image: "/images/teacher4.jpg" },
+  { id: 5, name: "Ashraful Alam", age: 30, position: "Biology Teacher", image: "/images/teacher5.jpg" },
   { id: 6, name: "Frank Thomas", age: 38, position: "History Teacher", image: "/images/teacher6.jpg" },
   { id: 7, name: "Grace Miller", age: 32, position: "Art Teacher", image: "/images/teacher7.jpg" },
   { id: 8, name: "Henry Davis", age: 45, position: "PE Teacher", image: "/images/teacher8.jpg" },
