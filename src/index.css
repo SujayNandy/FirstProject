@@ -2,7 +2,14 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  /* max-width: 1400px; */
+  /* align-items: center; */
+  /* display: flex; */
+  /* align-items: center; */
+  /* justify-content: center; */
 }
+
+
 
 /* Mobile Menu */
 .mobile-menu {
